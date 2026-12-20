@@ -2,7 +2,7 @@
 :root {
     --primary: #475569;            /* Abu-abu gelap elegan (Slate) */
     --primary-hover: #334155;      /* Abu-abu lebih pekat saat hover */
-    --primary-light: rgba(71, 85, 105, 0.1); 
+    --primary-light: rgba(71, 85, 105, 0.1);
     --dark: #0f172a;
     --dark-muted: #475569;
     --text-main: #1e293b;
@@ -17,7 +17,9 @@
 }
 
 /* Reset Dasar */
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -26,12 +28,14 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 body {
     background-color: var(--bg-main);
     color: var(--text-main);
     line-height: 1.7;
+    overflow-x: hidden;
 }
 
 .container {
@@ -64,7 +68,7 @@ body {
 
 /* Navbar Elegan */
 .navbar {
-    background: rgba(241, 245, 249, 0.9);
+    background: rgba(241, 245, 249, 0.92);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid rgba(203, 213, 225, 0.8);
@@ -80,7 +84,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 24px;
+    padding: 16px 24px;
+    gap: 16px;
 }
 
 .logo {
@@ -89,6 +94,7 @@ body {
     color: var(--dark);
     text-decoration: none;
     letter-spacing: -0.5px;
+    flex-shrink: 0;
 }
 
 .logo span {
@@ -99,6 +105,7 @@ body {
     display: flex;
     list-style: none;
     gap: 32px;
+    min-width: 0;
 }
 
 .nav-item a {
@@ -107,6 +114,7 @@ body {
     font-weight: 500;
     font-size: 0.95rem;
     transition: var(--transition);
+    white-space: nowrap;
 }
 
 .nav-item a:hover {
@@ -203,7 +211,7 @@ body {
     width: 320px;
     height: 320px;
     object-fit: cover;
-    object-position: center 70%; /* Menggeser fokus gambar lebih ke atas */
+    object-position: center 70%;
     border-radius: 50%;
     border: 6px solid var(--bg-card);
     box-shadow: var(--shadow-lg);
@@ -398,6 +406,38 @@ footer {
 
 /* Responsif Mobile & Tablet */
 @media (max-width: 900px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 16px;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 1.25rem;
+    }
+
+    .nav-list {
+        width: 100%;
+        gap: 18px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .nav-list::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-item a {
+        font-size: 0.88rem;
+    }
+
+    .hero {
+        padding-top: 130px;
+    }
+
     .hero-container {
         flex-direction: column-reverse;
         text-align: center;
@@ -424,5 +464,6 @@ footer {
 
     .cta-buttons {
         justify-content: center;
+        flex-wrap: wrap;
     }
 }
