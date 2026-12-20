@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio | Zidan Nawawi Putra</title>
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Navigasi -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Portofolio<span>.</span></a>
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#home">Beranda</a></li>
+                <li class="nav-item"><a href="#about">Tentang</a></li>
+                <li class="nav-item"><a href="#skills">Keahlian</a></li>
+                <li class="nav-item"><a href="#projects">Proyek</a></li>
+                <li class="nav-item"><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section (Teks Kiri, Foto Kanan) -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <!-- Teks di Sebelah Kiri -->
+            <div class="hero-text">
+                <span class="badge">Selamat Datang</span>
+                <h1>Halo, Saya <br><span class="highlight">Zidan Nawawi Putra</span></h1>
+                <h2>Mahasiswa Sistem Informasi</h2>
+                <p>Spesialisasi dalam analisis sistem, pengembangan aplikasi web interaktif, dan solusi integrasi data berbasis cloud.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary-btn">Lihat Proyek</a>
+                    <a href="#contact" class="btn secondary-btn">Hubungi Saya</a>
+                </div>
+            </div>
+
+            <!-- Foto di Sebelah Kanan -->
+            <div class="hero-image">
+                <div class="img-wrapper">
+                    <img src="DSC00514.jpg" alt="Foto Profil Zidan Nawawi Putra" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Mengenal Lebih Dekat</span>
+                <h2 class="section-title">Tentang Saya</h2>
+            </div>
+            <div class="about-card">
+                <p>Saya adalah mahasiswa jurusan <strong>Sistem Informasi</strong> yang memiliki antusiasme tinggi dalam merancang dan mengembangkan solusi teknologi modern. Berfokus pada pemecahan masalah secara terstruktur, integrasi sistem, dan pengembangan platform pendukung keputusan yang efisien dan intuitif.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Kompetensi</span>
+                <h2 class="section-title">Keahlian Utama</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">💻</div>
+                    <h3>Frontend Development</h3>
+                    <p>HTML5, CSS3, JavaScript, Responsive Design</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <h3>Automation & Integration</h3>
+                    <p>Google Apps Script, API Integration, Workflow Automation</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📱</div>
+                    <h3>Mobile App Development</h3>
+                    <p>MIT App Inventor, Mobile UI/UX Basics</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3>System Analysis</h3>
+                    <p>Sistem Pendukung Keputusan (SPK), Data Modeling</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Portofolio Kerja</span>
+                <h2 class="section-title">Proyek Pilihan</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-tag">Sistem Informasi</div>
+                    <div class="project-info">
+                        <h3>Sistem Pendukung Keputusan</h3>
+                        <p>Platform analisis berbasis kriteria terstruktur untuk membantu proses pengambilan keputusan yang presisi.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-tag">Otomatisasi</div>
+                    <div class="project-info">
+                        <h3>Integrasi Google Apps Script</h3>
+                        <p>Sistem otomatisasi alur kerja dan ekstraksi data dinamis terhubung langsung dengan Google Sheets.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-tag">Aplikasi Mobile</div>
+                    <div class="project-info">
+                        <h3>App Prototype MIT App Inventor</h3>
+                        <p>Pengembangan prototype aplikasi seluler interaktif untuk efisiensi manajemen data operasional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Mari Berdiskusi</span>
+                <h2 class="section-title">Hubungi Saya</h2>
+            </div>
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <input type="text" placeholder="Nama Lengkap" required />
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Alamat Email" required />
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="Pesan Anda..." required></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn submit-btn">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Zidan Nawawi Putra. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
